@@ -1,0 +1,52 @@
+{
+  "name": "cnpj-alfanumerico",
+  "version": "1.0.0",
+  "description": "Validação e cálculo de dígito verificador de CNPJ alfanumérico e numérico. Isomórfico: funciona em Node.js, Deno, Bun, browser e edge runtimes.",
+  "license": "MIT",
+  "author": "",
+  "repository": {
+    "type": "git",
+    "url": ""
+  },
+  "keywords": [
+    "cnpj",
+    "cnpj-alfanumerico",
+    "validacao",
+    "digito-verificador",
+    "dv",
+    "receita-federal",
+    "validador",
+    "brasil"
+  ],
+  "sideEffects": false,
+  "type": "module",
+  "files": [
+    "dist"
+  ],
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "bin": {
+    "cnpj-alfanumerico": "./dist/cli.cjs"
+  },
+  "scripts": {
+    "build": "tsup",
+    "test": "node --test test/index.mjs",
+    "prepublishOnly": "npm run build && npm test"
+  },
+  "devDependencies": {
+    "@types/node": "^25.9.1",
+    "tsup": "^8.4.0",
+    "typescript": "^5.8.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
