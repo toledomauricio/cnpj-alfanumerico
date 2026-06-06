@@ -1,4 +1,5 @@
 # cnpj-alfanumerico
+<<<<<<< HEAD
 
 Validação e cálculo de dígito verificador de **CNPJ alfanumérico** (novo formato RFB, Julho/2026) e **CNPJ numérico** (legado).
 
